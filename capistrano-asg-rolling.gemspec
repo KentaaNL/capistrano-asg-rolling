@@ -30,7 +30,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rake', '~> 13.0'
   spec.add_development_dependency 'rspec', '~> 3.0'
   spec.add_development_dependency 'simplecov', '~> 1.0'
-  spec.add_development_dependency 'webmock', '~> 3.11'
+  spec.add_development_dependency 'webmock', '~> 5.1'
 
   spec.add_dependency 'aws-sdk-autoscaling', '~> 1', '>= 1.100.0'
   spec.add_dependency 'aws-sdk-ec2', '~> 1'
